@@ -182,7 +182,7 @@ export const experiences: Experience[] = [
     role: "Full-Stack Engineer",
     company: "Skyline Digital",
     location: "Remote",
-    period: "2020 – 2022",
+    period: "2024 – 2026",
     description: "Built client-facing web applications and internal tooling across fintech and healthcare verticals.",
     bullets: [
       "Delivered 8 production applications from concept to launch on time and on budget.",

@@ -1,0 +1,117 @@
+/* ─── globals.css ──────────────────────────────────────────────────────────── */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Google Fonts (loaded via layout.tsx next/font — these are fallbacks) ── */
+
+/* ── CSS Custom Properties ─────────────────────────────────────────────────── */
+@layer base {
+  :root {
+    /* Light mode surface colors */
+    --bg-primary:   255 255 255;   /* white */
+    --bg-secondary: 247 247 245;   /* ink-50 */
+    --text-primary: 26 24 21;      /* ink-900 */
+    --text-muted:   110 103 95;    /* ink-500 */
+    --border:       217 213 208;   /* ink-200 */
+    --accent:       245 200 66;    /* amber-400 */
+  }
+
+  .dark {
+    /* Dark mode surface colors */
+    --bg-primary:   14 13 11;      /* ink-950 */
+    --bg-secondary: 26 24 21;      /* ink-900 */
+    --text-primary: 247 247 245;   /* ink-50  */
+    --text-muted:   143 136 128;   /* ink-400 */
+    --border:       61  57  53;    /* ink-700 */
+    --accent:       245 200 66;    /* amber-400 */
+  }
+}
+
+/* ── Base resets & typography ──────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    /* Smooth scrolling for anchor navigation */
+    scroll-behavior: smooth;
+    /* Prevent font size adjustment on orientation change */
+    -webkit-text-size-adjust: 100%;
+    /* Better font rendering */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white dark:bg-ink-950 text-ink-900 dark:text-ink-50;
+    @apply font-sans;
+    @apply transition-colors duration-300;
+    /* Prevent layout shift from scrollbar */
+    overflow-x: hidden;
+  }
+
+  /* Focus styles — accessible, not intrusive */
+  :focus-visible {
+    @apply outline-none ring-2 ring-amber-400 ring-offset-2 ring-offset-white dark:ring-offset-ink-950;
+  }
+
+  /* Remove default list styling in nav contexts */
+  nav ul, nav ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Headings use display font */
+  h1, h2, h3 {
+    @apply font-display;
+  }
+
+  /* Anchor base */
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  /* Reduce motion for users who prefer it */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* ── Utility layer additions ───────────────────────────────────────────────── */
+@layer utilities {
+  /* Text balance for headings */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Hide scrollbar but keep scroll functionality */
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Gradient text helper */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-400 to-amber-600;
+  }
+}
+
+/* ── Selection color ───────────────────────────────────────────────────────── */
+::selection {
+  background-color: rgb(245 200 66 / 0.3);
+  color: inherit;
+}

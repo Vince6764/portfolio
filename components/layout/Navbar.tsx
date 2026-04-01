@@ -46,12 +46,23 @@ export function Navbar() {
     return () => observers.forEach((o) => o?.disconnect());
   }, []);
 
-  const handleNavClick = (href: string) => {
-    setMobileOpen(false);
-    // Smooth scroll polyfill via native behavior
+const handleNavClick = (href: string) => {
+  setMobileOpen(false);
+  
+  // Small delay allows the mobile drawer to close before scrolling
+  setTimeout(() => {
     const el = document.querySelector(href);
-    el?.scrollIntoView({ behavior: "smooth" });
-  };
+    if (!el) return;
+
+    const offset = 80; // height of navbar
+    const top = el.getBoundingClientRect().top + window.pageYOffset - offset;
+    
+    window.scrollTo({
+      top,
+      behavior: "smooth",
+    });
+  }, 300);
+};
 
   return (
     <header

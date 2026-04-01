@@ -210,10 +210,10 @@ export const experiences: Experience[] = [
     company: "Kirinyaga University",
     location: "Nairobi, Kenya",
     period: "2023 – 2027",
-    description: "Graduated with honors. Focus on software engineering and HCI.",
+    description: "passionate about creating impactful digital experiences.",
     bullets: [
-      "Graduated With Second Class Upper Division",
-      "Senior thesis: 'Optimising React Render Performance in Data-Intensive Applications'.",
+      "Currently still pursuing my degree, maintaining good performance while working part-time as a freelance developer.",
+      "Senior project: 'Optimising React Render Performance in Data-Intensive Applications'.",
       "Teaching assistant for Data Structures & Algorithms.",
     ],
   },

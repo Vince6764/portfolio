@@ -23,7 +23,7 @@ import { personal, socialLinks } from "@/data";
 import { cn } from "@/lib/utils";
 
 // ── Map icon string → Lucide component ───────────────────────────────────────
-const ICON_MAP: Record<string, React.FC<{ size?: number; className?: string }>> = {
+const ICON_MAP: Record<string, any> = {
   Github,
   Linkedin,
   Facebook,

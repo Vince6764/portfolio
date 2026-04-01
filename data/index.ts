@@ -17,13 +17,13 @@ export const personal = {
   email: "viniouskiptoo916@gmail.com",
   location: "Nairobi, Kenya",
   available: true,
-  resumeUrl: "",
+  resumeUrl: "/resume.pdf",
   avatarUrl: "/images/avatar.jpg",
 };
 
 // ── Social Links ──────────────────────────────────────────────────────────────
 // icon: must match a key in ICON_MAP inside Footer.tsx and ContactSection.tsx
-// Replace each url with your real profile link
+
 export const socialLinks: SocialLink[] = [
   { label: "GitHub",    url: "https://github.com/",              icon: "Github"        },
   { label: "LinkedIn",  url: "https://linkedin.com/",             icon: "Linkedin"      },
@@ -32,7 +32,7 @@ export const socialLinks: SocialLink[] = [
   { label: "YouTube",   url: "https://youtube.com/",              icon: "Youtube"       },
   { label: "TikTok",    url: "https://tiktok.com/",               icon: "Music2"        },
   { label: "WhatsApp",  url: "https://wa.me/254757082258",        icon: "MessageCircle" },
-  // 👆 Replace 254700000000 with your real number (country code + number, no + or spaces)
+  
 ];
 
 // ── Projects ──────────────────────────────────────────────────────────────────

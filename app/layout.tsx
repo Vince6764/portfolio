@@ -41,7 +41,7 @@ const fontMono = DM_Mono({
 // ── SEO Metadata ──────────────────────────────────────────────────────────────
 // Replace all values below with your own information.
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yoursite.com"), // 👈 change to your domain
+  metadataBase: new URL("https://portfolio-two-omega-68.vercel.app/"), // 👈 change to your domain
   title: {
     default: `${personal.name} — ${personal.role}`,
     template: `%s | ${personal.name}`,
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://yoursite.com",
+    url: "https://portfolio-two-omega-68.vercel.app/",
     title: `${personal.name} — ${personal.role}`,
     description: personal.tagline,
     siteName: personal.name,

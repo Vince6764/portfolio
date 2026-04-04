@@ -30,7 +30,7 @@ export function Footer() {
       <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
         {/* Copyright */}
         <p className="text-sm text-ink-400 dark:text-ink-500 font-mono">
-          © {new Date().getFullYear()} {personal.name}, {personal.role}. Built with Next.js & Tailwind.
+          © {new Date().getFullYear()} {personal.name}, {personal.role}. All rights reserved.
         </p>
 
         {/* Social icons */}
